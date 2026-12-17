@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movies App - Catálogo de Películas</title>
+  <link rel="stylesheet" href="./src/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">MOVIES</h1>
+  </header>
+
+  <main class="container">
+    <section id="movies-grid" class="movies-grid" aria-label="Catálogo de películas">
+      <!-- Las tarjetas se generan dinámicamente con JavaScript -->
+    </section>
+
+    <div id="status-message" class="status-message" hidden></div>
+
+    <nav id="pagination" class="pagination" aria-label="Paginación">
+      <!-- Los controles de paginación se generan dinámicamente -->
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Movies App. Todos los derechos reservados.</p>
+  </footer>
+
+  <script type="module" src="./src/js/app.js"></script>
+</body>
+</html>
